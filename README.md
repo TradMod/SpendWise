@@ -1,0 +1,1 @@
+Spending Tracker - Built using Claude Code by Spec-Driven Development / AI Coding
